@@ -5,7 +5,7 @@
 <p align="center">A Mac music player that plays <b>one folder at a time</b>.<br>
 Pick a folder, and Treble plays the songs in it, top to bottom, while you work in other apps.</p>
 
-<p align="center"><a href="https://github.com/aditcher/Treble/releases/latest"><b>⬇ Download Treble for Mac</b></a></p>
+<p align="center"><a href="https://github.com/aditcher/Treble/releases/latest"><b>⬇ Download Treble for macOS</b></a> (Apple Silicon + Intel)<br><sub>Windows 11 version: coming</sub></p>
 
 ![Treble playing a folder](images/screenshot.png)
 
@@ -27,8 +27,8 @@ Pick a folder, and Treble plays the songs in it, top to bottom, while you work i
 - **Keeps playing when you close the window.** Click the Dock icon to bring it back. Space plays and pauses;
   ⌘→ / ⌘← skip.
 
-## Install
-1. Download the `.dmg` from the [latest release](https://github.com/aditcher/Treble/releases/latest).
+## Install on a Mac
+1. From the [latest release](https://github.com/aditcher/Treble/releases/latest), download **`Treble-<version>-macOS-Universal.dmg`** (one file for Apple Silicon and Intel Macs).
 2. Open it and drag **Treble** to **Applications**.
 3. Double-click Treble. The first time, macOS says it can't check the app for malicious software (Treble isn't
    notarized by Apple), and offers only **Done** or **Move to Trash**. Click **Done**.
