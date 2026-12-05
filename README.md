@@ -35,6 +35,10 @@ Pick a folder, and Treble plays the songs in it, top to bottom, while you work i
    (macOS 14: right-click → **Open**).
 
 **Every step explained, with what you'll see on screen: [INSTALL.md](INSTALL.md).**
+
+**Is it safe?** Yes. The first-launch warning appears for every app that isn't in Apple's paid notarization program; it
+doesn't mean anything harmful was found. Treble **never changes your music** and **never connects to the internet**:
+no accounts, no ads, no tracking. [More about safety](INSTALL.md#is-treble-safe).
 Needs macOS 14 Sonoma or later.
 
 ## Copyright

@@ -36,7 +36,9 @@ Either way, the steps are the same.
 4. You can delete the `.dmg` from Downloads now if you like.
 
 ### 3. Open Treble the first time (one-time security step)
-Treble is made by an independent developer and isn't notarized by Apple, so macOS asks you to confirm it once.
+**Don't worry about the warning you're about to see.** macOS shows it for every app from an independent developer who
+isn't in Apple's paid "notarization" program. It does **not** mean anything harmful was found. You confirm once, and it
+never asks again. (Why it's safe: see **[Is Treble safe?](#is-treble-safe)** below.)
 
 **macOS 15 Sequoia and later:**
 1. Open your **Applications** folder and **double-click Treble**.
@@ -80,6 +82,20 @@ macOS may ask you to confirm the new version once (step 3).
 
 ### 8. Remove Treble
 Quit Treble and drag **Treble** from Applications to the Trash. Your music files are never touched; Treble only reads them.
+
+---
+
+## Is Treble safe?
+**Yes.** Treble only plays the music you pick:
+- It **never changes, moves or deletes your music**. It only reads your songs.
+- It has **no internet connection at all**: no accounts, no ads, no tracking, nothing sent anywhere.
+- The only files it makes are temporary copies for some formats, in its own temp folder, deleted automatically.
+- It's easy to remove: drag it from Applications to the Trash.
+
+**Check your download is genuine (optional):** only download Treble from
+[this project's releases page](https://github.com/aditcher/Treble/releases). In **Terminal**, type `shasum -a 256 `
+(with a space), drag the downloaded `.dmg` onto the window, press Return, and compare the result with the
+**sha256** number GitHub shows next to the file under **Assets** (also printed in each release's notes).
 
 ---
 
