@@ -23,7 +23,7 @@ Pick a folder, and Treble plays the songs in it, top to bottom, while you work i
   ⌘→ / ⌘← skip.
 
 ## Install
-1. Download `Treble 1.0.dmg` from the [latest release](https://github.com/aditcher/Treble/releases/latest).
+1. Download `Treble.1.0.dmg` from the [latest release](https://github.com/aditcher/Treble/releases/latest).
 2. Open it and drag **Treble** to **Applications**.
 3. The first time, macOS may say it can't check the app (Treble isn't notarized by Apple). Right-click Treble, choose
    **Open**, then **Open** again. Or go to System Settings → Privacy & Security → **Open Anyway**.
