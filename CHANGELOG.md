@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0 (2026-12-05)
+- **Bass and Treble.** A new **Tone** button in the bottom bar opens two sliders, -12 to +12 dB, with the middle as flat
+  (Bass shapes the deep notes below about 160 Hz, Treble the high notes above about 5 kHz). **Flat** resets both;
+  double-click a slider to reset just that one. The Tone button lights up when the tone isn't flat, and your setting is
+  remembered. Keys: ⌥⌘↑/↓ bass, ⌃⌘↑/↓ treble, ⌥⌘0 flat (Playback menu).
+- Boosting turns the overall level down a little first, so loud songs don't distort.
+- Playback now runs through Apple's audio engine; it picks up again by itself when you switch speakers or plug in
+  headphones.
+
 ## 1.0.0 (2026-12-05)
 First public release.
 

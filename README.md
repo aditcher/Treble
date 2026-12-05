@@ -18,12 +18,17 @@ Pick a folder, and Treble plays the songs in it, top to bottom, while you work i
   playing on its own.
 - **Looks good.** Album cover, colors taken from the cover, and four visuals: Bars, Wave, Sparkles and Rays (⌘1–⌘4).
   Show mode (⌘L) fills the window with the visuals.
+- **Bass and Treble.** Click **Tone** for two sliders, middle = flat. Boost the deep notes or the high notes, or turn
+  them down; **Flat** puts both back. Treble remembers your setting.
+
+  <img src="images/tone.png" width="300" alt="Tone pop-up with Bass and Treble sliders">
+
 - **See-through.** Fade the window so your desktop shows through, while text and buttons stay solid (⌘] / ⌘[ / ⌘0).
 - **Keeps playing when you close the window.** Click the Dock icon to bring it back. Space plays and pauses;
   ⌘→ / ⌘← skip.
 
 ## Install
-1. Download `Treble.1.0.dmg` from the [latest release](https://github.com/aditcher/Treble/releases/latest).
+1. Download the `.dmg` from the [latest release](https://github.com/aditcher/Treble/releases/latest).
 2. Open it and drag **Treble** to **Applications**.
 3. Double-click Treble. The first time, macOS says it can't check the app for malicious software (Treble isn't
    notarized by Apple), and offers only **Done** or **Move to Trash**. Click **Done**.
