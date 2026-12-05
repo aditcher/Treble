@@ -5,7 +5,7 @@
 <p align="center">A Mac music player that plays <b>one folder at a time</b>.<br>
 Pick a folder, and Treble plays the songs in it, top to bottom, while you work in other apps.</p>
 
-<p align="center"><a href="https://github.com/aditcher/Treble/releases/latest"><b>⬇ Download Treble for macOS</b></a> (Apple Silicon + Intel)<br><sub>Windows 11 version: coming</sub></p>
+<p align="center"><a href="https://github.com/aditcher/Treble/releases/latest"><b>⬇ Download Treble for Mac</b></a><br>one download for Apple Silicon (M1–M4) <b>and</b> Intel Macs<br><sub>Microsoft Windows 11 version: coming</sub></p>
 
 ![Treble playing a folder](images/screenshot.png)
 
@@ -28,7 +28,7 @@ Pick a folder, and Treble plays the songs in it, top to bottom, while you work i
   ⌘→ / ⌘← skip.
 
 ## Install on a Mac
-1. From the [latest release](https://github.com/aditcher/Treble/releases/latest), download **`Treble-<version>-macOS-Universal.dmg`** (one file for Apple Silicon and Intel Macs).
+1. From the [latest release](https://github.com/aditcher/Treble/releases/latest), download **`Treble-<version>-Mac-AppleSilicon-and-Intel.dmg`** (the same file for Apple Silicon and Intel Macs).
 2. Open it and drag **Treble** to **Applications**.
 3. Double-click Treble. The first time, macOS says it can't check the app for malicious software (Treble isn't
    notarized by Apple), and offers only **Done** or **Move to Trash**. Click **Done**.
@@ -36,7 +36,7 @@ Pick a folder, and Treble plays the songs in it, top to bottom, while you work i
    with your password or Touch ID, then click **Open**. You only do this once.
    (On macOS 14 Sonoma you can instead right-click Treble, choose **Open**, then **Open** again.)
 
-Needs macOS 14 Sonoma or later. Runs on Apple Silicon and Intel Macs.
+Needs macOS 14 Sonoma or later. Runs on Macs with Apple Silicon (M1, M2, M3, M4…) and on Intel Macs. Not sure which you have? Apple menu → About This Mac.
 
 ## Copyright
 Copyright © 2026 Aaron Ditcher. All rights reserved. You're welcome to download and use the app. The source code is not
