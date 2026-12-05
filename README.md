@@ -5,7 +5,7 @@
 <p align="center">A Mac music player that plays <b>one folder at a time</b>.<br>
 Pick a folder, and Treble plays the songs in it, top to bottom, while you work in other apps.</p>
 
-<p align="center"><a href="https://github.com/aditcher/Treble/releases/latest"><b>⬇ Download Treble for Mac</b></a><br>one download for Apple Silicon (M1–M4) <b>and</b> Intel Macs<br><sub>Microsoft Windows 11 version: coming</sub></p>
+<p align="center"><a href="https://github.com/aditcher/Treble/releases/latest"><b>⬇ Download Treble for Mac</b></a><br>one download for Apple Silicon (M1–M4) <b>and</b> Intel Macs<br><sub>Microsoft Windows 11 version: coming</sub><br><a href="INSTALL.md"><b>📖 Step-by-step install directions</b></a></p>
 
 ![Treble playing a folder](images/screenshot.png)
 
@@ -27,16 +27,15 @@ Pick a folder, and Treble plays the songs in it, top to bottom, while you work i
 - **Keeps playing when you close the window.** Click the Dock icon to bring it back. Space plays and pauses;
   ⌘→ / ⌘← skip.
 
-## Install on a Mac
-1. From the [latest release](https://github.com/aditcher/Treble/releases/latest), download **`Treble-<version>-Mac-AppleSilicon-and-Intel.dmg`** (the same file for Apple Silicon and Intel Macs).
-2. Open it and drag **Treble** to **Applications**.
-3. Double-click Treble. The first time, macOS says it can't check the app for malicious software (Treble isn't
-   notarized by Apple), and offers only **Done** or **Move to Trash**. Click **Done**.
-4. Open **System Settings → Privacy & Security**, scroll down to the line about Treble, click **Open Anyway**, confirm
-   with your password or Touch ID, then click **Open**. You only do this once.
-   (On macOS 14 Sonoma you can instead right-click Treble, choose **Open**, then **Open** again.)
+## Install on a Mac (short version)
+1. From the [latest release](https://github.com/aditcher/Treble/releases/latest), download
+   **`Treble-<version>-Mac-AppleSilicon-and-Intel.dmg`**. It's the same file for Apple Silicon and Intel Macs.
+2. Open it and drag **Treble** onto **Applications**.
+3. First launch only: double-click Treble → **Done**, then **System Settings → Privacy & Security → Open Anyway**
+   (macOS 14: right-click → **Open**).
 
-Needs macOS 14 Sonoma or later. Runs on Macs with Apple Silicon (M1, M2, M3, M4…) and on Intel Macs. Not sure which you have? Apple menu → About This Mac.
+**Every step explained, with what you'll see on screen: [INSTALL.md](INSTALL.md).**
+Needs macOS 14 Sonoma or later.
 
 ## Copyright
 Copyright © 2026 Aaron Ditcher. All rights reserved. You're welcome to download and use the app. The source code is not
