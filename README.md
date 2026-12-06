@@ -2,10 +2,10 @@
 
 <h1 align="center">Treble</h1>
 
-<p align="center">A Mac music player that plays <b>one folder at a time</b>.<br>
+<p align="center">A music player for <b>Mac and Windows</b> that plays <b>one folder at a time</b>.<br>
 Pick a folder, and Treble plays the songs in it, top to bottom, while you work in other apps.</p>
 
-<p align="center"><a href="https://github.com/aditcher/Treble/releases/latest"><b>⬇ Download Treble for Mac</b></a><br>one download for Apple Silicon (M1–M4) <b>and</b> Intel Macs<br><sub>Microsoft Windows 11 version: coming</sub><br><a href="INSTALL.md"><b>📖 Step-by-step install directions</b></a></p>
+<p align="center"><a href="https://github.com/aditcher/Treble/releases/latest"><b>⬇ Download Treble for Mac</b></a><br>one download for Apple Silicon (M1–M4) <b>and</b> Intel Macs<br><a href="https://github.com/aditcher/Treble/releases/download/v1.1.0/Treble-1.1.0-Microsoft-Windows-11.zip"><b>⬇ Download Treble for Windows 11</b></a> <sub>(new)</sub><br><a href="INSTALL.md"><b>📖 Step-by-step install directions</b></a></p>
 
 ![Treble playing a folder](images/screenshot.png)
 
@@ -26,6 +26,13 @@ Pick a folder, and Treble plays the songs in it, top to bottom, while you work i
 - **See-through.** Fade the window so your desktop shows through, while text and buttons stay solid (⌘] / ⌘[ / ⌘0).
 - **Keeps playing when you close the window.** Click the Dock icon to bring it back. Space plays and pauses;
   ⌘→ / ⌘← skip.
+
+## Install on Windows 11 (short version)
+1. Download **[`Treble-1.1.0-Microsoft-Windows-11.zip`](https://github.com/aditcher/Treble/releases/download/v1.1.0/Treble-1.1.0-Microsoft-Windows-11.zip)**, right-click it → **Extract all**.
+2. Open the folder and double-click **Treble.exe**. If Windows says "Windows protected your PC", click **More info** → **Run anyway** (it appears because Treble isn't signed with a paid certificate; it doesn't mean anything is wrong).
+3. Click **Browse…** to pick a folder of songs (or **Songs…** to pick a few). Closing the window keeps the music playing; use the Treble icon near the clock to bring it back or quit.
+
+The Windows version is new (first release); keys use Ctrl instead of ⌘. Details: [INSTALL.md](INSTALL.md#part-b--microsoft-windows).
 
 ## Install on a Mac (short version)
 1. From the [latest release](https://github.com/aditcher/Treble/releases/latest), download

@@ -1,6 +1,7 @@
 # Changelog
 
 ## 1.1.0 (2026-12-05)
+- **New (2026-12-06): Treble for Windows 11** (`Treble-1.1.0-Microsoft-Windows-11.zip`), same look and features; first release, keys use Ctrl instead of ⌘, closing the window hides it near the clock.
 - **Bass and Treble.** A new **Tone** button in the bottom bar opens two sliders, -12 to +12 dB, with the middle as flat
   (Bass shapes the deep notes below about 160 Hz, Treble the high notes above about 5 kHz). **Flat** resets both;
   double-click a slider to reset just that one. The Tone button lights up when the tone isn't flat, and your setting is

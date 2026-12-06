@@ -6,7 +6,7 @@
 |---|---|
 | **Mac with Apple Silicon** (M1, M2, M3, M4…) | Follow **Part A** below |
 | **Mac with an Intel chip** | Follow **Part A** below: it's the same file and the same steps |
-| **Microsoft Windows 11 / 10** | Not available yet. A Windows version is in the works; this page will get a Part B when it's ready |
+| **Microsoft Windows 11** | Follow **Part B** at the bottom of this page |
 
 **Not sure which Mac you have?** Click the Apple menu (the Apple logo, top-left corner of the screen) → **About This Mac**.
 If it says **Chip: Apple M…**, you have Apple Silicon. If it says **Processor: … Intel …**, you have an Intel Mac.
@@ -99,9 +99,39 @@ Quit Treble and drag **Treble** from Applications to the Trash. Your music files
 
 ---
 
-## Part B — Microsoft Windows
-Coming. A Windows 11 version is being built; its download and steps will appear here and on the
-[releases page](https://github.com/aditcher/Treble/releases).
+## Part B — Microsoft Windows 11
+The Windows version is new (first release, Treble 1.1.0). It looks and works like the Mac one. It was tested automatically and on a virtual Windows 11 computer, not yet on many real PCs, so if something doesn't work or the sound isn't right, please [open an Issue](https://github.com/aditcher/Treble/issues) and say what you saw.
+
+### 1. Download
+1. Go to the **[latest release](https://github.com/aditcher/Treble/releases/latest)**.
+2. Under **Assets**, click **`Treble-1.1.0-Microsoft-Windows-11.zip`** (about 67 MB), or use this direct link: [download](https://github.com/aditcher/Treble/releases/download/v1.1.0/Treble-1.1.0-Microsoft-Windows-11.zip). Don't click "Source code (zip)" or "Source code (tar.gz)": those only hold this web page.
+3. The file goes to your **Downloads** folder.
+
+### 2. Unzip it
+1. Open **Downloads**, right-click the zip → **Extract all…** → **Extract**.
+2. A folder opens with one file in it: **Treble.exe**. You can move that folder anywhere you like (for example Documents). Treble needs no installer.
+
+### 3. Open it the first time
+1. Double-click **Treble.exe**.
+2. Windows may show a blue box, **"Windows protected your PC"**. That's normal for apps that aren't signed with a paid certificate. Click **More info**, then **Run anyway**. You only do this once for this file.
+3. Treble opens. To keep it handy, right-click **Treble.exe** → **Show more options** → **Pin to Start** (or **Send to → Desktop (create shortcut)**).
+
+### 4. Use it
+- **Browse…** picks a folder of songs; **Songs…** picks a few songs. Treble plays the songs inside that folder, top to bottom (folders inside it are left out).
+- **Space** plays and pauses. **Ctrl+→ / Ctrl+←** go to the next / previous song. **Ctrl+O** opens a folder.
+- **Tone** opens the Bass and Treble sliders (Ctrl+Alt+↑/↓ bass, Ctrl+Shift+↑/↓ treble, Ctrl+Alt+0 flat).
+- Visuals: **Ctrl+1 to Ctrl+4**; **Ctrl+L** fills the window with the visuals. See-through: **Ctrl+]** more, **Ctrl+[** less, **Ctrl+0** solid.
+- **Closing the window keeps the music playing.** Click the Treble icon near the clock (click the little **^** arrow if you don't see it) to bring it back. Right-click the icon → **Quit** (or press **Ctrl+Q**) to stop it.
+
+### 5. More song types (optional)
+Windows plays MP3, AAC/M4A, FLAC, WAV, WMA and AIFF by itself. For OGG, Opus, APE, WavPack and others, install the free ffmpeg once: open **Windows Terminal** or **PowerShell** and type `winget install ffmpeg`. Treble finds it by itself.
+
+### 6. Check your download is genuine (optional)
+Only download Treble from [this project's releases page](https://github.com/aditcher/Treble/releases). Open **PowerShell**, type `Get-FileHash ` (with a space), drag the downloaded zip onto the window and press Enter. The result should be (capital letters are fine):
+`e219cfba78e92da4bd589be6725f608c50ce8d3238f26fe431ebc67ac46ef070`
+
+### 7. Remove it
+Close Treble (right-click its icon near the clock → **Quit**), then delete the folder you extracted. Its small settings file is in `%APPDATA%\Treble` (type that in File Explorer's address bar to find it); you can delete that too. Treble has no internet connection at all and never changes your music.
 
 ---
 
