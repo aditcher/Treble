@@ -1,9 +1,16 @@
 # Changelog
 
+## Windows 1.1.1 (2026-12-06) — Windows only
+- **This folder / All folders** buttons beside "Songs", like the Mac. Your choice is remembered, and the music and animations keep going when you switch.
+- **Rays** has its own half-sun of rays under the title that surge on loud hits, and the cover disc sends out shockwave rings.
+- **Sparkles** is a music display of glowing rainbow star dots with fireworks on the beats.
+- The Treble logo and name sit in the upper left. The Wave is unchanged.
+- Download: `Treble-1.1.1-Microsoft-Windows-11.zip` on the 1.1.3 release.
+
 ## 1.1.3 (2026-12-06) — Mac only
 - **Wave is back to its original calm look.** The livelier Wave from 1.1.2 was too wild, so the Wave button shows the original layered waves again.
 - Rays and Sparkles stay as in 1.1.2.
-- Windows stays at 1.1.0 (no change).
+- Windows has its own version, 1.1.1 (see above).
 
 ## 1.1.2 (2026-12-06) — Mac only
 - **Rays looks different from Bars now.** Rays draws its own half-sun of rays under the title. It has feelings: quiet music gives a short calm fan, loud music long thick rays, and every loud hit makes the rays surge, sends a shockwave ring out from the sun and flings sparks. The spinning disc above does the same.

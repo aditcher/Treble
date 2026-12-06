@@ -100,11 +100,11 @@ Quit Treble and drag **Treble** from Applications to the Trash. Your music files
 ---
 
 ## Part B — Microsoft Windows 11
-The Windows version is new (first release, Treble 1.1.0). It looks and works like the Mac one. It was tested automatically and on a virtual Windows 11 computer, not yet on many real PCs, so if something doesn't work or the sound isn't right, please [open an Issue](https://github.com/aditcher/Treble/issues) and say what you saw.
+The Windows version is quite new (Treble for Windows 1.1.1). It looks and works like the Mac one. It was tested automatically and on a virtual Windows 11 computer, not yet on many real PCs, so if something doesn't work or the sound isn't right, please [open an Issue](https://github.com/aditcher/Treble/issues) and say what you saw.
 
 ### 1. Download
 1. Go to the **[latest release](https://github.com/aditcher/Treble/releases/latest)**.
-2. Under **Assets**, click **`Treble-1.1.0-Microsoft-Windows-11.zip`** (about 67 MB), or use this direct link: [download](https://github.com/aditcher/Treble/releases/download/v1.1.0/Treble-1.1.0-Microsoft-Windows-11.zip). Don't click "Source code (zip)" or "Source code (tar.gz)": those only hold this web page.
+2. Under **Assets**, click **`Treble-1.1.1-Microsoft-Windows-11.zip`** (about 67 MB), or use this direct link: [download](https://github.com/aditcher/Treble/releases/download/v1.1.3/Treble-1.1.1-Microsoft-Windows-11.zip). Don't click "Source code (zip)" or "Source code (tar.gz)": those only hold this web page.
 3. The file goes to your **Downloads** folder.
 
 ### 2. Unzip it
