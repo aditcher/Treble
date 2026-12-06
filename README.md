@@ -10,7 +10,7 @@ Pick a folder, and Treble plays the songs in it, top to bottom, while you work i
 ![Treble playing a folder](images/screenshot.png)
 
 ## What it does
-- **Plays the folder you pick, and only that folder.** No library, no import, no sync. Folders inside it are left out.
+- **Plays the folder you pick.** No library, no import, no sync. On the Mac, two buttons beside the song list choose what you see: **This folder** (the default: only the songs right in the folder) or **All folders** (also every song in the folders inside it).
 - **Plays nearly every audio format.** MP3, AAC, ALAC, FLAC, WAV and AIFF play directly. OGG, Opus, WMA, APE, DSD, AC3 and
   more play too if [ffmpeg](https://formulae.brew.sh/formula/ffmpeg) is installed (`brew install ffmpeg`).
 - **Leaves your music alone.** Treble only reads your files; it never changes, moves or deletes them.

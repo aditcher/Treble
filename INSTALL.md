@@ -21,7 +21,7 @@ Either way, the steps are the same.
 ### 1. Download
 1. Go to the **[latest release](https://github.com/aditcher/Treble/releases/latest)**.
 2. Under **Assets**, click **`Treble-<version>-Mac-AppleSilicon-and-Intel.dmg`**
-   (for example `Treble-1.1.0-Mac-AppleSilicon-and-Intel.dmg`).
+   (for example `Treble-1.1.1-Mac-AppleSilicon-and-Intel.dmg`).
    Don't click "Source code (zip)" or "Source code (tar.gz)": GitHub adds those to every release, and here they only
    hold this web page, not the app.
 3. The file goes to your **Downloads** folder (about 2 MB).
@@ -61,7 +61,7 @@ From then on, Treble opens normally, like any other app.
 
 ### 5. Play your music
 1. Click **📂 Browse…** and choose a **folder that has songs in it** (for example an album folder).
-   Treble plays the songs in that folder, top to bottom. Folders inside it are left out.
+   Treble plays the songs in that folder, top to bottom. Folders inside it are left out, unless you click **All folders** above the song list (click **This folder** to go back).
 2. Or **drag a folder or a few songs** onto the Treble window.
 3. **Space** plays and pauses; **⌘→ / ⌘←** go to the next / previous song.
 4. **Tone** (bottom bar) opens **Bass** and **Treble**; **Flat** resets them.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-06) — Mac only
+- **This folder / All folders.** Two buttons beside "Songs" choose what the list shows: only the songs right in the folder you picked (the default), or every song in that folder and all the folders inside it. Your choice is remembered. The little bars and the animations keep going when you switch.
+- Windows stays at 1.1.0 (no change).
+
 ## 1.1.0 (2026-12-05)
 - **New (2026-12-06): Treble for Windows 11** (`Treble-1.1.0-Microsoft-Windows-11.zip`), same look and features; first release, keys use Ctrl instead of ⌘, closing the window hides it near the clock.
 - **Bass and Treble.** A new **Tone** button in the bottom bar opens two sliders, -12 to +12 dB, with the middle as flat
