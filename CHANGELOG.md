@@ -1,9 +1,14 @@
 # Changelog
 
+## 1.1.3 (2026-12-06) — Mac only
+- **Wave is back to its original calm look.** The livelier Wave from 1.1.2 was too wild, so the Wave button shows the original layered waves again.
+- Rays and Sparkles stay as in 1.1.2.
+- Windows stays at 1.1.0 (no change).
+
 ## 1.1.2 (2026-12-06) — Mac only
 - **Rays looks different from Bars now.** Rays draws its own half-sun of rays under the title. It has feelings: quiet music gives a short calm fan, loud music long thick rays, and every loud hit makes the rays surge, sends a shockwave ring out from the sun and flings sparks. The spinning disc above does the same.
 - **Sparkles is now a music display.** Columns of glowing, rainbow-colored star dots rise and fall with the song, the highest peaks wear a 4-point star, embers float up from the tops, and fireworks burst over them on the beats. Quiet music leaves a calm twinkling sky.
-- **Wave is livelier and reacts faster:** the swells follow the loudness, and every loud hit sends a crest rolling out from the middle.
+- Wave was made livelier in this version; 1.1.3 put it back to the original look.
 - The app's logo and name ("Treble") sit in the upper left, next to the window buttons.
 - Windows stays at 1.1.0 (no change).
 
