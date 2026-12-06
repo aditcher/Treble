@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.2 (2026-12-06) — Mac only
+- **Rays looks different from Bars now.** Rays draws its own half-sun of rays under the title. It has feelings: quiet music gives a short calm fan, loud music long thick rays, and every loud hit makes the rays surge, sends a shockwave ring out from the sun and flings sparks. The spinning disc above does the same.
+- **Sparkles is now a music display.** Columns of glowing, rainbow-colored star dots rise and fall with the song, the highest peaks wear a 4-point star, embers float up from the tops, and fireworks burst over them on the beats. Quiet music leaves a calm twinkling sky.
+- **Wave is livelier and reacts faster:** the swells follow the loudness, and every loud hit sends a crest rolling out from the middle.
+- The app's logo and name ("Treble") sit in the upper left, next to the window buttons.
+- Windows stays at 1.1.0 (no change).
+
 ## 1.1.1 (2026-12-06) — Mac only
 - **This folder / All folders.** Two buttons beside "Songs" choose what the list shows: only the songs right in the folder you picked (the default), or every song in that folder and all the folders inside it. Your choice is remembered. The little bars and the animations keep going when you switch.
 - Windows stays at 1.1.0 (no change).

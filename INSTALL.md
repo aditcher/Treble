@@ -21,7 +21,7 @@ Either way, the steps are the same.
 ### 1. Download
 1. Go to the **[latest release](https://github.com/aditcher/Treble/releases/latest)**.
 2. Under **Assets**, click **`Treble-<version>-Mac-AppleSilicon-and-Intel.dmg`**
-   (for example `Treble-1.1.1-Mac-AppleSilicon-and-Intel.dmg`).
+   (for example `Treble-1.1.2-Mac-AppleSilicon-and-Intel.dmg`).
    Don't click "Source code (zip)" or "Source code (tar.gz)": GitHub adds those to every release, and here they only
    hold this web page, not the app.
 3. The file goes to your **Downloads** folder (about 2 MB).
