@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.4 (2026-12-06) — Mac only
+- **A tidier top of the window.** The folder row moved up next to the Treble logo and name: "Music Folder", the folder path and **Browse…** now sit on one line right beside the window buttons. That gives about 60 pixels back to the cover, the visuals and the song list.
+
 ## Windows 1.1.1 (2026-12-06) — Windows only
 - **This folder / All folders** buttons beside "Songs", like the Mac. Your choice is remembered, and the music and animations keep going when you switch.
 - **Rays** has its own half-sun of rays under the title that surge on loud hits, and the cover disc sends out shockwave rings.
